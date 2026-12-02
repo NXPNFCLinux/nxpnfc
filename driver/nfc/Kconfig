@@ -22,13 +22,3 @@ config NXP_NFC_SPI
 
 	  If unsure, say N.
 
-
-config NXP_NFC_RECOVERY
-	bool "NXP based NFC minimal FW update support"
-	depends on NXP_NFC_I2C && I2C
-        default y
-	help
-	  This enables NFC minimal FW update.
-
-	  If unsure, say N.
-

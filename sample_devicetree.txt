@@ -1,0 +1,19 @@
+//For I2C I/F
+nxpnfc: nxpnfc@28 {
+    compatible = "nxp,nxpnfc";
+    reg = <0x28>;
+    nxp,nxpnfc-irq = <&gpio26 0 0>;
+    nxp,nxpnfc-ven = <&gpio26 2 0>;
+    nxp,nxpnfc-fw-dwnld = <&gpio26 4 0>;
+};
+
+
+//For SPI I/F
+nxpnfc@0 {
+    compatible = "nxp,nxpnfc";
+    reg = <0>;
+    nxp,nxpnfc-irq = <&gpio26 0 0>;
+    nxp,nxpnfc-ven = <&gpio26 2 0>;
+    nxp,nxpnfc-fw-dwnld = <&gpio26 4 0>;
+    spi-max-frequency = <7000000>;
+};
