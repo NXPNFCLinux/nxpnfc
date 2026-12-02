@@ -1,6 +1,6 @@
 /******************************************************************************
  * Copyright (C) 2015, The Linux Foundation. All rights reserved.
- * Copyright (C) 2019-2021 NXP
+ * Copyright (C) 2019-2021, 2026 NXP
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -48,7 +48,7 @@ struct spi_dev {
 };
 
 int nfc_spi_dev_probe(struct spi_device *client);
-int nfc_spi_dev_remove(struct spi_device *client);
+static void  nfc_spi_dev_remove(struct spi_device *client);
 int nfc_spi_dev_suspend(struct device *device);
 int nfc_spi_dev_resume(struct device *device);
 uint8_t *add_spi_write_prefix(uint8_t *cmd);
